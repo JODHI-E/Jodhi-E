@@ -1,16 +1,29 @@
-## Hi there 👋
 
-<!--
-**JODHI-E/Jodhi-E** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm a Cybersecurity Student 👋
 
-Here are some ideas to get you started:
+## About Me
+- Aspiring Penetration Tester and Red Team Operator.
+- Learning Cybersecurity, Networking and Linux.
+- Practising ethical hacking in authorised lab environments.
+- Interested in Vulnerability Assessment and Web Security.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Skills I'm Learning
+- Linux / Kali Linux
+- Networking (TCP/IP, DNS, HTTP)
+- Nmap
+- Wireshark
+- Burp Suite
+- Python
+- Web Application Security
+
+## Current Learning
+- Google Cybersecurity Professional Certificate
+
+## Projects
+Coming soon! I am building practical cybersecurity projects.
+
+## My Goal
+To become a professional Penetration Tester and Red Team Operator.
+
+---
+*Learning every day. Practising ethically. Building continuously.*
